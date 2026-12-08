@@ -34,3 +34,7 @@ python -m http.server 8000
 - 确认页脚 ICP 与公安备案信息和当前登记信息一致。
 - 确认 `sitemap.xml` 中的地址正确。
 - 不要将服务器配置、账号、密码、Token 或密钥提交到本仓库。
+
+## License
+
+[Apache License 2.0](./LICENSE)
